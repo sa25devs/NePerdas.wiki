@@ -136,11 +136,3 @@ Include when useful:
 Feature ideas and general feedback are welcome via the same store contact options. We read reports to improve NePerdas; we may not reply to every message.
 
 ---
-
-## Related docs
-
-| Doc | Audience |
-|---|---|
-| [`PRIVACY.md`](PRIVACY.md) | Privacy policy |
-| [`README.md`](README.md) | Project overview & build notes |
-| [`ARCHITECTURE.md`](ARCHITECTURE.md) | Developer structure (not required for end users) |
